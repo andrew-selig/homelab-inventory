@@ -13,3 +13,15 @@ A project for tracking homelab devices, workloads, and their relationships.
 
 Inventory records will be entered manually.
 Automatic discovery and detailed network port mapping are outside the initial scope.
+
+## Example inventory
+
+The following fictional records illustrate the intended inventory model.
+
+| Type | Name | Details |
+| --- | --- | --- |
+| Device | lab-host-01 | Mini PC with 16 GB RAM, 256 GB storage, and two network ports |
+| Workload | home-assistant | Home automation service running on lab-host-01 |
+
+The device record describes the hardware.
+The workload record describes a service and identifies its host.
