@@ -25,3 +25,6 @@ The following fictional records illustrate the intended inventory model.
 
 The device record describes the hardware.
 The workload record describes a service and identifies its host.
+
+In the initial model, each workload runs on one device.
+A device can host zero or more workloads.
