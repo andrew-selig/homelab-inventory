@@ -20,7 +20,7 @@ The following fictional records illustrate the intended inventory model.
 
 | Type | Name | Details |
 | --- | --- | --- |
-| Device | lab-host-01 | Mini PC with 16 GB RAM, 256 GB storage, and two network ports |
+| Device | lab-host-01 | Mini PC; 16 GB RAM; 256 GB storage; 2 network ports |
 | Workload | home-assistant | Home automation service running on lab-host-01 |
 
 The device record describes the hardware.
